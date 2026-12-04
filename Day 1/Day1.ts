@@ -1,11 +1,7 @@
-import fs from "node:fs";
+import { txtParser } from "../utilities/txtParser.ts";
 
-let ds = "";
+const dsString = txtParser(
+  "C:/Proyectos/Advent-Of-Code-2026/Day 1/exampleDs.txt",
+);
 
-try {
-  ds = fs.readFileSync("Day 1/exampleDs.txt", "utf8");
-} catch (error) {
-  console.error(error);
-}
-
-console.debug(ds);
+console.debug(dsString.split("\r\n"));
